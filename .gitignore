@@ -5,6 +5,7 @@ build/
 .env
 .env.*
 !.env.example
+!.env.prod.example
 *.log
 npm-debug.log*
 .DS_Store
